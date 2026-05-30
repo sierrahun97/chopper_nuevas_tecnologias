@@ -1,0 +1,10 @@
+matplotlib
+numpy==2.4.4
+packaging==26.2
+pandas==3.0.2
+python-dateutil==2.9.0.post0
+requests
+seaborn
+setuptools==82.0.1
+six==1.17.0
+wheel==0.47.0
